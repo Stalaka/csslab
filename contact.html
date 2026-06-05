@@ -19,31 +19,35 @@
     </header>
 
     <main>
-        <h2>Log an Issue / Contact Us</h2>
-        <p>Use the form below to report coop issues or request egg deliveries.</p>
+        <h2>Log an Issue / Request Delivery</h2>
+        <p>Use the form below to reach out to the farm managers.</p>
 
         <form>
-            <p>
-                Your Name: <br>
-                <input type="text" name="name" required>
-            </p>
+            <fieldset>
+                <legend>Contact Form</legend>
 
-            <p>
-                Reason for Contact: <br>
-                <select name="reason">
-                    <option>Log a New Batch</option>
-                    <option>Report Broken Eggs</option>
-                    <option>Order Delivery</option>
-                </select>
-            </p>
+                <p>
+                    Full Name: <br>
+                    <input type="text" name="fullName" required>
+                </p>
 
-            <p>
-                Message: <br>
-                <textarea rows="4" cols="40" name="message"></textarea>
-            </p>
+                <p>
+                    Email Address: <br>
+                    <input type="email" name="emailAddress" required>
+                </p>
 
-            <br>
-            <button type="submit">Send Message</button>
+                <p>
+                    Requested Delivery Date: <br>
+                    <input type="date" name="deliveryDate">
+                </p>
+
+                <p>Are you a returning customer?</p>
+                <input type="radio" id="yesCust" name="customer" value="yes"> Yes <br>
+                <input type="radio" id="noCust" name="customer" value="no"> No <br>
+
+                <br>
+                <input type="submit" value="Send Message">
+            </fieldset>
         </form>
     </main>
 
