@@ -3,32 +3,50 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="csslab.css">
     <title>Egg System - Gallery</title>
 </head>
 
 <body>
     <header>
-        <h1>Farm Gallery</h1>
         <nav>
-            <a href="index.html">Home</a> |
-            <a href="inventory.html">Inventory</a> |
-            <a href="gallery.html">Gallery</a> |
+            <a href="index.html">Home</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="gallery.html">Gallery</a>
             <a href="contact.html">Contact Us</a>
         </nav>
-        <hr>
     </header>
 
     <main>
-        <h2>Life on the Farm</h2>
-        <p>Here are some pictures of our coops and daily harvest.</p>
+        <h2>Farm Gallery</h2>
+        <p>Hover over the cards below to see information about our farm photos.</p>
 
-        <img src="images/chicken.jpeg" alt="Morning Collection" width="300">
-        <img src="images/coop.jpg" alt="Chickens hanging out on the coop" width="300">
+        <div class="gallery-container">
+            <div class="card">
+                <div class="card-inner">
+                    <div class="front">
+                        <img src="images/chicken.jpeg" alt="Morning Collection">
+                    </div>
+                    <div class="back">
+                        <h3>Daily Collection</h3>
+                        <p>Fresh organic eggs gathered from the nests daily.</p>
+                    </div>
+                </div>
+            </div>
 
-        <br><br>
-        <p><i>More pictures coming soon...</i></p>
+            <div class="card">
+                <div class="card-inner">
+                    <div class="front">
+                        <img src="images/coop.jpg" alt="Coop View">
+                    </div>
+                    <div class="back">
+                        <h3>The Chicken Coop</h3>
+                        <p>Our hens hanging out safely around their home roost.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
-
 </body>
 
 </html>

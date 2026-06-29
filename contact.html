@@ -3,55 +3,49 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="style/style.css">
     <title>Egg System - Contact</title>
 </head>
 
 <body>
     <header>
-        <h1>Contact the Farm</h1>
         <nav>
-            <a href="index.html">Home</a> |
-            <a href="inventory.html">Inventory</a> |
-            <a href="gallery.html">Gallery</a> |
+            <a href="index.html">Home</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="gallery.html">Gallery</a>
             <a href="contact.html">Contact Us</a>
         </nav>
-        <hr>
     </header>
 
     <main>
-        <h2>Log an Issue / Request Delivery</h2>
-        <p>Use the form below to reach out to the farm managers.</p>
+        <h2>Contact Us</h2>
+        <p>Fill out this form to send a message to the farm handlers.</p>
 
         <form>
+            <fieldset>
+                <legend>Send a Message</legend>
 
-            <b>Contact Form</b>
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
 
-            <p>
-                Full Name: <br>
-                <input type="text" name="fullName" required>
-            </p>
+                <label for="email">Your Email Address:</label>
+                <input type="email" id="email" name="email" required>
 
-            <p>
-                Email Address: <br>
-                <input type="email" name="emailAddress" required>
-            </p>
+                <label for="date">Date of Request:</label>
+                <input type="date" id="date" name="date">
 
-            <p>
-                Requested Delivery Date: <br>
-                <input type="date" name="deliveryDate">
-            </p>
+                <p>Are you a returning visitor?</p>
+                <input type="radio" id="yes" name="visitor" value="yes"> Yes
+                <input type="radio" id="no" name="visitor" value="no" checked> No
+                <br><br>
 
-            <p>Are you a returning customer?</p>
-            <input type="radio" id="yesCust" name="customer" value="yes"> Yes <br>
-            <input type="radio" id="noCust" name="customer" value="no"> No <br>
+                <label for="message">Message Details:</label>
+                <textarea id="message" name="message" rows="4"></textarea>
 
-            <br>
-            <input type="submit" value="Send Message">
-
+                <input type="submit" value="Submit Form">
+            </fieldset>
         </form>
     </main>
-
-
 </body>
 
 </html>
