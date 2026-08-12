@@ -21,15 +21,19 @@
         <h2>Contact Us</h2>
         <p>Fill out this form to send a message to the farm handlers.</p>
 
-        <form>
+        <!-- Container to display JavaScript validation error/success messages -->
+        <div id="error-message" style="margin-bottom: 15px; font-weight: bold;"></div>
+
+        <!-- Added id="farmContactForm" so JavaScript can validate it -->
+        <form id="farmContactForm">
             <fieldset>
                 <legend>Send a Message</legend>
 
                 <label for="name">Your Name:</label>
-                <input type="text" id="name" name="name" required>
+                <input type="text" id="name" name="name">
 
                 <label for="email">Your Email Address:</label>
-                <input type="email" id="email" name="email" required>
+                <input type="email" id="email" name="email">
 
                 <label for="date">Date of Request:</label>
                 <input type="date" id="date" name="date">
@@ -46,6 +50,9 @@
             </fieldset>
         </form>
     </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="jslab.js"></script>
 </body>
 
 </html>

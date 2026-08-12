@@ -19,9 +19,28 @@
 
     <main>
         <h1>Welcome to the Egg Management System</h1>
+
+
+        <h3 id="welcome-message" style="color: #2e7d32; margin-bottom: 20px;"></h3>
+
         <h2>About Our Farm</h2>
         <p>This website helps us track our daily egg production on the farm. We pride ourselves on healthy hens and
             fresh eggs daily.</p>
+
+
+        <button id="toggleBtn" onclick="toggleFarmDetails()"
+            style="padding: 8px 15px; margin-bottom: 15px; cursor: pointer;">Show Extra Farm Details</button>
+        <div id="extraInfo"
+            style="display: none; background: #e8f5e9; padding: 15px; border-left: 4px solid #2e7d32; margin-bottom: 15px;">
+            <p><strong>Additional Farm Metrics:</strong> We house over 500 free-range hens producing an average of 450
+                eggs daily!</p>
+        </div>
+
+        <br>
+
+
+        <button onclick="changeThemeColor()" style="padding: 8px 15px; margin-bottom: 20px; cursor: pointer;">Toggle
+            Highlight Color</button>
 
         <h3>Farm Reminders:</h3>
         <ul>
@@ -32,6 +51,9 @@
 
         <img src="images/basket.jpeg" alt="A basket of farm eggs" width="400" style="margin-top: 15px;">
     </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="jslab.js"></script>
 </body>
 
 </html>
